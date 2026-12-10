@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8835dd61-b446-4a59-a33b-15b48f5c2092">
+  <producedTypes>
+    <objectType typeId="d7b34348-c1f4-4429-9a71-ef00adcc10cc" valueTypeId="252e5ae8-239a-4e56-a0ec-de0142d88d7a"/>
+    <refType typeId="40d138fd-76c2-41f0-9481-09f441a85854" valueTypeId="c98d0a9d-a03a-444a-b16f-513ad97e069d"/>
+    <selectionType typeId="0f725810-028d-4dc7-bd1c-de2a0bb20549" valueTypeId="a32c0a0a-36df-42f7-bbf3-35510a74dac8"/>
+    <listType typeId="ac93522b-3271-43da-95d5-9b6fb5e08302" valueTypeId="499498f8-240f-49dd-acaf-15ba56d2453f"/>
+    <managerType typeId="9770df5a-c4ea-4d7b-9c74-ca6e7ad6c238" valueTypeId="ba1bf6a7-bd7a-4a35-838f-7ae23f3f985d"/>
+  </producedTypes>
+  <name>СтатусыЗадач</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы задач</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СтатусыЗадач.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.СтатусыЗадач.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="6c7d5791-3fdd-4545-b31d-060665672671">
+    <name>ЭтоЗавершающий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Это завершающий</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

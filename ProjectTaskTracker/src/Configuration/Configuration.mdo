@@ -38,4 +38,8 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.УправлениеЗадачами</subsystems>
+  <catalogs>Catalog.Исполнители</catalogs>
+  <catalogs>Catalog.Проекты</catalogs>
+  <catalogs>Catalog.СтатусыЗадач</catalogs>
 </mdclass:Configuration>
