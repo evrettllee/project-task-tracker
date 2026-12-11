@@ -38,10 +38,13 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.АналитикаИОтчеты</subsystems>
   <subsystems>Subsystem.УправлениеЗадачами</subsystems>
   <catalogs>Catalog.Исполнители</catalogs>
   <catalogs>Catalog.Проекты</catalogs>
   <catalogs>Catalog.СтатусыЗадач</catalogs>
   <documents>Document.ПостановкаЗадачи</documents>
+  <reports>Report.ЗагрузкаИсполнителей</reports>
+  <reports>Report.ЗадачиПоПроектам</reports>
   <informationRegisters>InformationRegister.ИсторияСтатусов</informationRegisters>
 </mdclass:Configuration>
