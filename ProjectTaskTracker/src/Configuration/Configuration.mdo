@@ -42,4 +42,6 @@
   <catalogs>Catalog.Исполнители</catalogs>
   <catalogs>Catalog.Проекты</catalogs>
   <catalogs>Catalog.СтатусыЗадач</catalogs>
+  <documents>Document.ПостановкаЗадачи</documents>
+  <informationRegisters>InformationRegister.ИсторияСтатусов</informationRegisters>
 </mdclass:Configuration>

@@ -10,4 +10,6 @@
   <content>Catalog.Исполнители</content>
   <content>Catalog.Проекты</content>
   <content>Catalog.СтатусыЗадач</content>
+  <content>Document.ПостановкаЗадачи</content>
+  <content>InformationRegister.ИсторияСтатусов</content>
 </mdclass:Subsystem>
