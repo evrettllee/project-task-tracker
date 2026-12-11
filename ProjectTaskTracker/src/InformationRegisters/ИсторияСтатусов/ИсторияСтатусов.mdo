@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba6c20a3-ff4f-49a2-9e31-dcbf9431bf08">
+  <producedTypes>
+    <selectionType typeId="4a0d6a46-1b33-4c07-b681-7c32daa78c0b" valueTypeId="0ce19917-270d-4821-bb44-fe528bc62edd"/>
+    <listType typeId="c0f4d4f6-c68e-4b11-ad42-9805854f00c4" valueTypeId="fad85a7e-51c5-4814-82ea-8ee01bbf74d6"/>
+    <managerType typeId="afa80e1e-9f15-4db4-9a23-3390c8ab6c0f" valueTypeId="097bb280-3e86-4904-b273-2769bed7ae75"/>
+    <recordSetType typeId="0d1548ad-9ec2-417c-8a8b-daaca3ca4092" valueTypeId="a96ce057-5452-477d-919b-6f6738633f35"/>
+    <recordKeyType typeId="61ef72f2-4544-455a-9a91-f6a6e78ccfb1" valueTypeId="f24373db-836e-4ad1-85b3-b442b4e53dc2"/>
+    <recordType typeId="75eaf1d8-6cb8-479a-84da-d50200ec683d" valueTypeId="cf9b2597-a9a4-49a0-93ba-67ae51ba3d61"/>
+    <recordManagerType typeId="9548540d-78d7-4e2e-aa69-fd8ad4430f96" valueTypeId="2828839e-c477-4e07-b2c4-b05fd860291e"/>
+  </producedTypes>
+  <name>ИсторияСтатусов</name>
+  <synonym>
+    <key>ru</key>
+    <value>История статусов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>RecorderPosition</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="d99f9a7d-19c4-41e6-8112-186d5fb8d522">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатусыЗадач</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ed6815f4-5c9d-4403-98f2-306fd1bfca5e">
+    <name>Исполнитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исполнитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Исполнители</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="07da3390-61d9-4876-8fe4-f3d05524b9ed">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="9648d4e3-9cf6-4fdc-a5dc-39141ce033c1">
+    <name>Задача</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задача</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ПостановкаЗадачи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="e7950c86-52ad-4689-a159-26191ebff318">
+    <name>Проект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проект</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Проекты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>
