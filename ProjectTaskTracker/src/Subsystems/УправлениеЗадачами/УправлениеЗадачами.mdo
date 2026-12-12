@@ -12,4 +12,5 @@
   <content>Catalog.СтатусыЗадач</content>
   <content>Document.ПостановкаЗадачи</content>
   <content>InformationRegister.ИсторияСтатусов</content>
+  <content>Document.ОтчетОВыполнении</content>
 </mdclass:Subsystem>
