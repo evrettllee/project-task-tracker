@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9d4f5f1f-d556-4d05-9644-1d203c5febe5">
+  <producedTypes>
+    <objectType typeId="b6ea22a3-eb30-4699-8607-1d7de58c4eb4" valueTypeId="8f59079d-b5e5-447b-8760-4bb38b6ed5bb"/>
+    <managerType typeId="4057fb93-9756-465e-9895-b5ba4ff7167a" valueTypeId="34911b3f-5e33-424b-b44d-69fbd33d951a"/>
+  </producedTypes>
+  <name>ЗагрузкаИсполнителей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка исполнителей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ЗагрузкаИсполнителей.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="736b7fc2-f74f-4df1-b320-96f317b0d361">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

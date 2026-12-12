@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1f1546b1-66ab-4ad1-9540-a87b0a44055c">
+  <producedTypes>
+    <objectType typeId="351b0dee-4332-42dd-ab54-033d8ad46b78" valueTypeId="34efccb5-bf96-46f6-bda6-a653d3ca2187"/>
+    <managerType typeId="f81daaa1-200b-4765-b4d6-290a7d7ec593" valueTypeId="5c5449fe-a4e3-43e8-ba32-22449144b4a8"/>
+  </producedTypes>
+  <name>ЗадачиПоПроектам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Задачи по проектам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ЗадачиПоПроектам.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="000f25aa-02e6-4fe1-8e68-2d656d9eb0cb">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
