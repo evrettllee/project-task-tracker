@@ -15,6 +15,7 @@
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
+  <version>1.1</version>
   <usedMobileApplicationFunctionalities>
     <functionality>
       <use>true</use>
@@ -43,6 +44,7 @@
   <catalogs>Catalog.Исполнители</catalogs>
   <catalogs>Catalog.Проекты</catalogs>
   <catalogs>Catalog.СтатусыЗадач</catalogs>
+  <documents>Document.ОтчетОВыполнении</documents>
   <documents>Document.ПостановкаЗадачи</documents>
   <reports>Report.ЗагрузкаИсполнителей</reports>
   <reports>Report.ЗадачиПоПроектам</reports>
